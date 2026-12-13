@@ -1,5 +1,4 @@
-# 👋 Halo, Saya Ebin Diarta Pratama!
-
+# 👨‍💻 Ebin Diarta Pratama
 ### 🎓 Mahasiswa Informatika | 💻 Web Developer | 🎮 Game Developer
 
 > *"Setiap ahli pernah menjadi pemula. Terus belajar, terus berkarya, dan jangan pernah berhenti berinovasi."*
