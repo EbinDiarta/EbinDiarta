@@ -12,7 +12,7 @@
 
 📧 Email: ebindiartapratama@gmail.com
 
-🌐 Website: [My Journey](https://ebindiarta.github.io/My-Journey/)
+🌐 Website: [My Journey](https://ebindiarta.vercel.app)
 
 ---
 
