@@ -1,83 +1,82 @@
 # 👋 Welcome to My Digital Space!
+
 ## Ebin Diarta Pratama
-### 🎓 Mahasiswa Informatika | 💻 Web Developer | 🎮 Game Developer
+### 🎓 Informatics Student | 💻 Web Developer | 🎮 Game Developer
 
 > *"Setiap ahli pernah menjadi pemula. Terus belajar, terus berkarya, dan jangan pernah berhenti berinovasi."*
 
-Saya adalah mahasiswa **Program Studi Informatika, Universitas Jambi** yang memiliki ketertarikan terhadap teknologi, pengembangan perangkat lunak, dan pemecahan masalah secara kreatif.
+Halo! Saya **Ebin Diarta Pratama**, mahasiswa **Program Studi Informatika, Universitas Jambi** yang memiliki ketertarikan pada teknologi, pengembangan perangkat lunak, dan pemecahan masalah secara kreatif.
 
-Saya senang mempelajari teknologi baru, membangun aplikasi berbasis web, serta mengembangkan permainan digital. Bagi saya, pemrograman bukan sekadar menulis kode, melainkan proses mengubah ide menjadi sesuatu yang bermanfaat.
-
----
-
-## 🚀 Tentang Saya
-
-- 🎓 Mahasiswa Informatika **Universitas Jambi**
-- 📍 Berasal dari **Kerinci, Jambi, Indonesia**
-- 💻 Memiliki ketertarikan pada **Pengembangan Web**
-- 🎮 Memiliki ketertarikan pada **Pengembangan Game**
-- 🌱 Terus mempelajari teknologi dan mengembangkan keterampilan baru
-- 🎯 Berkomitmen untuk terus belajar, berkembang, dan berinovasi
+Saya senang mengeksplorasi teknologi baru, membangun aplikasi berbasis web, serta mengembangkan permainan digital. Bagi saya, pemrograman bukan sekadar menulis kode, melainkan sebuah proses untuk mengubah ide menjadi solusi dan karya yang bermanfaat.
 
 ---
 
-## 🛠️ Teknologi dan Perangkat yang Digunakan
+## 🚀 About Me
 
-### 💻 Bahasa Pemrograman
+- 🎓 Mahasiswa Program Studi Informatika, Universitas Jambi.
+- 📍 Berasal dari Kerinci, Jambi, Indonesia.
+- 💻 Tertarik pada Web Development dan pengembangan aplikasi.
+- 🎮 Tertarik pada Game Development dan desain permainan digital.
+- 🌱 Senang mempelajari teknologi baru dan mengembangkan keterampilan.
+- 🎯 Berkomitmen untuk terus belajar, berkarya, dan berinovasi.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,cs" alt="Bahasa Pemrograman" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,cs" alt="Programming Languages" />
 </p>
 
-### ⚙️ Framework, Database, dan Perangkat Pengembangan
+### ⚙️ Frameworks, Database & Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=bootstrap,laravel,mysql,unity,vscode,visualstudio,git,github,figma" alt="Framework dan Tools" />
+  <img src="https://skillicons.dev/icons?i=bootstrap,laravel,mysql,unity,vscode,visualstudio,git,github,figma" alt="Frameworks, Database and Development Tools" />
 </p>
 
 ---
 
-## 🎮 Proyek Unggulan
+## 🎮 Featured Projects
 
-| Proyek                  | Deskripsi                                                          | Teknologi             |
-| ----------------------- | ------------------------------------------------------------------ | --------------------- |
-| 🏠 Wisma Al Kahf        | Sistem informasi pengelolaan rumah kos                             | PHP, MySQL, Bootstrap |
-| 🍽️ Pemesanan Makanan   | Aplikasi pemesanan makanan berbasis pemrograman berorientasi objek | Python                |
-| 🌿 Budaya Bunga Tanjung | Dokumentasi digital adat dan budaya Desa Bunga Tanjung             | HTML, CSS, JavaScript |
-| 🎮 CoalPeak             | Permainan edukasi petualangan RPG tentang pengelolaan sampah       | Unity, C#             |
+| Project | Description | Technologies |
+|:---|:---|:---|
+| 🏠 **Wisma Al Kahf** | Sistem informasi untuk pengelolaan rumah kos, mencakup data kamar, penghuni, pemesanan, pembayaran, dan laporan. | PHP, MySQL, Bootstrap |
+| 🍽️ **Pemesanan Makanan** | Aplikasi pemesanan makanan yang menerapkan konsep Object-Oriented Programming (OOP) dengan pemisahan tanggung jawab antarkelas. | Python |
+| 🌿 **Budaya Bunga Tanjung** | Website dokumentasi digital untuk memperkenalkan adat, tradisi, kuliner, dan kerajinan Desa Bunga Tanjung. | HTML, CSS, JavaScript |
+| 🎮 **CoalPeak** | Game edukasi bergenre Adventure RPG yang mengangkat tema pengelolaan sampah dan kepedulian terhadap lingkungan. | Unity, C# |
 
 ---
 
-
-## 📊 Statistik GitHub
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EbinDiarta&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Statistik GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbinDiarta&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Bahasa Pemrograman Teratas" />
+  <img src="https://github-readme-stats.vercel.app/api?username=EbinDiarta&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbinDiarta&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Programming Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EbinDiarta&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=EbinDiarta&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
 </p>
 
 ---
 
-
-## 📫 Mari Terhubung!
+## 📫 Let's Connect!
 
 <p align="left">
   <a href="mailto:ebindiartapratama@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://ebindiarta.vercel.app">
-    <img src="https://img.shields.io/badge/Portofolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/EbinDiarta">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://wa.me/6285273002241">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
 </p>
 
 ---
@@ -96,14 +95,20 @@ Saya senang mempelajari teknologi baru, membangun aplikasi berbasis web, serta m
 
 — **Q.S. Al-Insyirah: 5–6**
 
+<p align="center">
+  <b>Q.S. Ar-Rum: 21 🤍 Q.S. Al-Furqan: 74</b>
+  <br/><br/>
+  <i>"Semoga cinta menghadirkan ketenangan, kasih sayang, dan keberkahan."</i>
+</p>
+
 ---
 
 <p align="center">
-  <b>✨ Terima Kasih Telah Berkunjung! ✨</b>
+  <b>✨ Thank You for Visiting My Profile! ✨</b>
   <br/><br/>
   <i>"Setiap langkah adalah proses, setiap proses adalah pembelajaran."</i>
   <br/><br/>
-  🚀 Terus belajar • Terus berkarya • Terus berkembang
+  🚀 Keep Learning • Keep Creating • Keep Growing
   <br/><br/>
   🤍 <b>Semoga setiap usaha menjadi jalan menuju keberhasilan.</b>
 </p>
