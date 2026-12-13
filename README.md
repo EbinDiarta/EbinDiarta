@@ -81,19 +81,23 @@ Saya senang mengeksplorasi teknologi baru, membangun aplikasi berbasis web, sert
 
 ---
 
-## 🤍 Pengingat Diri
+<h2 align="center">✨ Words to Live By</h2>
 
-**﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾**
+<p align="center">
+  <b>﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾</b>
+  <br/><br/>
+  <i>"Dan tidak ada taufik (keberhasilan) bagiku melainkan dengan (pertolongan) Allah."</i>
+  <br/><br/>
+  — <b>Q.S. Hud: 88</b>
+</p>
 
-*"Dan tidak ada taufik (keberhasilan) bagiku melainkan dengan (pertolongan) Allah."*
-
-— **Q.S. Hud: 88**
-
-**﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾**
-
-*"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan."*
-
-— **Q.S. Al-Insyirah: 5–6**
+<p align="center">
+  <b>﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾</b>
+  <br/><br/>
+  <i>"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan."</i>
+  <br/><br/>
+  — <b>Q.S. Al-Insyirah: 5–6</b>
+</p>
 
 <p align="center">
   <b>Q.S. Ar-Rum: 21 🤍 Q.S. Al-Furqan: 74</b>
