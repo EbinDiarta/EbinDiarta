@@ -1,4 +1,5 @@
-# 👨‍💻 Ebin Diarta Pratama
+# 👋 Welcome to My Digital Space!
+## Ebin Diarta Pratama
 ### 🎓 Mahasiswa Informatika | 💻 Web Developer | 🎮 Game Developer
 
 > *"Setiap ahli pernah menjadi pemula. Terus belajar, terus berkarya, dan jangan pernah berhenti berinovasi."*
