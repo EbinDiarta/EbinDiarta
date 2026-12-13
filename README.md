@@ -52,14 +52,13 @@ Saya senang mengeksplorasi teknologi baru, membangun aplikasi berbasis web, sert
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EbinDiarta&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbinDiarta&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Programming Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=EbinDiarta&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EbinDiarta&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EbinDiarta&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=EbinDiarta&theme=tokyonight&hide_border=true" width="70%" />
 </p>
-
 ---
 
 ## 📫 Let's Connect!
