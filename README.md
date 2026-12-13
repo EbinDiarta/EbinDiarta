@@ -75,6 +75,9 @@ Saya senang mempelajari teknologi baru, membangun aplikasi berbasis web, serta m
   <a href="https://github.com/EbinDiarta">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://wa.me/6285273002241">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
 </p>
 
 ---
@@ -95,8 +98,12 @@ Saya senang mempelajari teknologi baru, membangun aplikasi berbasis web, serta m
 
 ---
 
-\<p align="center">
-&#x20; ⭐ \<b>Terima kasih telah mengunjungi profil GitHub saya!\</b>
-&#x20; \<br/>
-&#x20; \<i>Terus belajar, terus berkarya, dan jangan pernah berhenti bertumbuh.\</i>
-\</p>
+<p align="center">
+  <b>✨ Terima Kasih Telah Berkunjung! ✨</b>
+  <br/><br/>
+  <i>"Setiap langkah adalah proses, setiap proses adalah pembelajaran."</i>
+  <br/><br/>
+  🚀 Terus belajar • Terus berkarya • Terus berkembang
+  <br/><br/>
+  🤍 <b>Semoga setiap usaha menjadi jalan menuju keberhasilan.</b>
+</p>
