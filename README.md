@@ -14,7 +14,7 @@ Saya senang mengeksplorasi teknologi baru, membangun aplikasi berbasis web, sert
 ## 🚀 About Me
 
 - 🎓 Mahasiswa Program Studi Informatika, Universitas Jambi.
-- 📍 Berasal dari Kerinci, Jambi, Indonesia.
+-  📍 Berasal dari Kerinci, Jambi, Indonesia.
 - 💻 Tertarik pada Web Development dan pengembangan aplikasi.
 - 🎮 Tertarik pada Game Development dan desain permainan digital.
 - 🌱 Senang mempelajari teknologi baru dan mengembangkan keterampilan.
